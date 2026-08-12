@@ -15,7 +15,7 @@ The objective was to configure a Linux server for a small business by:
 - Configuring file permissions according to the required access levels
 - Verifying the resulting configuration
 
-## Environment
+## 1. Environment
 
 - **OS:** Ubuntu Linux
 - **Shell:** Bash
@@ -25,21 +25,6 @@ The objective was to configure a Linux server for a small business by:
 - **Ownership:** `chown`
 - **Permissions:** `chmod`
 - **Verification:** `id`, `getent`, `ls`
-
----
-
-## 1. User and Group Structure
-
-| Employee | Role | Group |
-|---|---|---|
-| Andrew | System Administrator | IT |
-| Julius | Legal | Legal |
-| Chizi | Human Resource Manager | HR |
-| Jeniffer | Sales Manager | Sales |
-| Adeola | Business Strategist | Sales |
-| Bach | CEO | Admin |
-| Gozie | IT Intern | Intern |
-| Ogochukwu | Finance Manager | Finance |
 
 ---
 
@@ -162,15 +147,15 @@ ls -lah company_documents
 
 ## 7. Assign File Ownership
 
-| File | Owner | Group |
-|---|---|---|
-| Business Models | Bach | Admin |
-| Business Projections | Adeola | Sales |
-| Company Vision and Mission Statement | Bach | Admin |
-| Contract Documents | Julius | Legal |
-| Employee Data | Chizi | HR |
-| Finance Budgets | Ogochukwu | Finance |
-| Server Configuration Script | Andrew | IT |
+| File                                 | Owner     | Group   |
+| ------------------------------------ | --------- | ------- |
+| Business Models                      | Bach      | Admin   |
+| Business Projections                 | Adeola    | Sales   |
+| Company Vision and Mission Statement | Bach      | Admin   |
+| Contract Documents                   | Julius    | Legal   |
+| Employee Data                        | Chizi     | HR      |
+| Finance Budgets                      | Ogochukwu | Finance |
+| Server Configuration Script          | Andrew    | IT      |
 
 ```bash
 sudo chown Bach:Admin "company_documents/Business Models"
@@ -220,8 +205,6 @@ sudo chmod 764 "company_documents/Contract Documents"
 sudo chmod 764 "company_documents/Employee Data"
 sudo chmod 764 "company_documents/Finance Budgets"
 ```
-
-
 
 Expected result:
 
